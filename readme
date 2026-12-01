@@ -1,0 +1,45 @@
+Student Performance Analyzer 🐍
+
+Project Description
+
+A Python-based Student Performance Analyzer that calculates student averages, assigns grades, identifies pass/fail students, and finds the class topper.
+
+Concepts Used:
+
+Python Functions
+
+Lambda Expressions
+
+Conditional Statements
+
+Lists and Dictionaries
+
+Sorting and Filtering
+
+Built-in Python Functions
+
+Features
+
+Calculate student averages
+
+Automatically assign grades
+
+Identify pass and fail students
+
+Sort students by their average marks
+
+Find the class topper
+
+Technologies Used
+
+Python 3
+
+How to Run
+
+Install Python 3.
+
+Download or clone this repository.
+
+Open the project folder in VS Code.
+
+Run:
